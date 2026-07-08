@@ -1,0 +1,39 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "text": "Learn, learn, and learn again until it sticks",
+      "completed": false
+    },
+    {
+      "id": "AAGbZJ920iA",
+      "text": "Build, build, and build again until it works",
+      "completed": false
+    },
+    {
+      "id": "zSaAU673x-c",
+      "text": "Complete each days tasks and learn as much",
+      "completed": false
+    },
+    {
+      "id": "fmDwo86TPfo",
+      "text": "Progress as fast as possible",
+      "completed": false
+    },
+    {
+      "id": "oVIlRaq12iI",
+      "text": "hi",
+      "completed": false
+    },
+    {
+      "id": "9jlyJw6WXNQ",
+      "text": "Completely understand what is going on...",
+      "completed": false
+    },
+    {
+      "id": "YeRgob69jf8",
+      "text": "",
+      "completed": false
+    }
+  ]
+}
